@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WishPot – Gift the dream, not the clutter</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22wg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230a8f5b%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2316b57a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M14%2030Q14%2055%2032%2055Q50%2055%2050%2030Z%22%20fill%3D%22url%28%23wg%29%22/%3E%3Crect%20x%3D%2211%22%20y%3D%2226%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%223.5%22%20fill%3D%22%23064e3b%22/%3E%3Cpath%20d%3D%22M32%2050C24%2044%2025%2038%2029%2038C31%2038%2032%2040%2032%2040C32%2040%2033%2038%2035%2038C39%2038%2040%2044%2032%2050Z%22%20fill%3D%22%23f4c04e%22/%3E%3Cpath%20d%3D%22M32%203L35%2011L43%2014L35%2017L32%2025L29%2017L21%2014L29%2011Z%22%20fill%3D%22%23e0a21b%22/%3E%3Ccircle%20cx%3D%2248%22%20cy%3D%2212%22%20r%3D%222.2%22%20fill%3D%22%23f4c04e%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2218%22%20r%3D%221.6%22%20fill%3D%22%23f4c04e%22/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f3faf6;--card:#fff;--ink:#0d2a20;--mute:#56705f;--acc:#0a8f5b;--deep:#064e3b;--on:#fff;--gold:#e0a21b;--line:#d3eadb;--soft:#e0f5e9;--sh:0 8px 24px rgba(6,78,59,.1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08150f;--card:#10231a;--ink:#e8f6ee;--mute:#9bb8a7;--acc:#34d399;--deep:#6ee7b7;--on:#04241a;--gold:#f4c04e;--line:#21402f;--soft:#143222;--sh:0 8px 24px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#08150f;--card:#10231a;--ink:#e8f6ee;--mute:#9bb8a7;--acc:#34d399;--deep:#6ee7b7;--on:#04241a;--gold:#f4c04e;--line:#21402f;--soft:#143222;--sh:0 8px 24px rgba(0,0,0,.4)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+.w{max-width:760px;margin:0 auto;padding:0 18px}
+header{padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:24px;color:var(--acc);letter-spacing:-.3px}.logo span{color:var(--gold)}
+.btn{background:linear-gradient(135deg,var(--acc),#16b57a);color:var(--on);border:0;border-radius:999px;padding:12px 22px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:var(--sh);text-decoration:none;display:inline-block}
+.btn.o{background:transparent;color:var(--acc);border:2px solid var(--acc);box-shadow:none}
+.stk{position:relative;font-size:14px;padding:9px 16px}
+.stk small{position:absolute;top:-9px;right:-4px;background:var(--gold);color:#2a1a00;border-radius:8px;padding:1px 7px;font-size:10px;font-weight:800;transform:rotate(6deg)}
+.tg{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 11px;cursor:pointer}
+.hero{text-align:center;padding:38px 16px 40px;border-radius:28px;border:1px solid var(--line);background:radial-gradient(110% 80% at 50% 0%,var(--soft),transparent 70%),var(--card);box-shadow:var(--sh)}
+.tag{display:inline-block;background:var(--soft);color:var(--deep);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:700}
+h1{font-size:35px;line-height:1.15;margin:14px 0}h1 em{color:var(--acc);font-style:normal}
+.sub{color:var(--mute);font-size:17px;max-width:520px;margin:0 auto 22px}
+.cnt{margin-top:16px;font-weight:700;color:var(--deep)}
+h2{font-size:25px;margin:0 0 8px}section{padding:28px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--sh)}
+@media(min-width:640px){h1{font-size:44px}}
+.step{display:flex;gap:14px;margin:10px 0}.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acc);color:var(--on);display:grid;place-items:center;font-weight:800}
+.step span{display:block;color:var(--mute);font-size:15px}
+.goal{border:1px solid var(--line);border-radius:18px;padding:16px;background:var(--card);box-shadow:var(--sh);margin-bottom:12px}
+.gh{display:flex;justify-content:space-between;font-weight:700;gap:8px}.gs{font-size:13px;color:var(--mute)}
+.amts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.amts button{flex:1;min-width:70px;border:1.5px solid var(--acc);background:transparent;color:var(--acc);border-radius:10px;padding:10px 4px;font-weight:700;cursor:pointer}
+.cu{display:flex;gap:8px;margin-top:10px}.cu input{margin:0}.cu button{white-space:nowrap}
+input[type=text],input[type=email],input[type=tel],input[type=date],input[type=number]{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;margin:5px 0}
+select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:16px;margin:5px 0}
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:9}.mask.on{display:flex}
+.mod{background:var(--card);border-radius:22px;padding:20px;max-width:440px;width:100%;max-height:90vh;overflow:auto}
+.tc{font-size:12px;color:var(--mute);background:var(--soft);border-radius:12px;padding:10px;margin:8px 0;max-height:130px;overflow:auto}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0}
+#qr{display:flex;justify-content:center;background:#fff;border-radius:16px;padding:14px;width:fit-content;margin:10px auto}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:8px}.err{color:#d33;font-size:13px;text-align:center;margin-top:6px}
+.hide{display:none}footer{padding:24px 0 40px;text-align:center;color:var(--mute);font-size:14px}
+.upi{background:var(--soft);border-radius:12px;padding:10px;text-align:center;font-size:14px;margin:10px 0;word-break:break-all}
+</style></head><body>
+<div class="w">
+<header><div class="logo"><svg width="38" height="38" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="wg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a8f5b"/><stop offset="1" stop-color="#16b57a"/></linearGradient></defs><path d="M14 30Q14 55 32 55Q50 55 50 30Z" fill="url(#wg)"/><rect x="11" y="26" width="42" height="7" rx="3.5" fill="#064e3b"/><path d="M32 50C24 44 25 38 29 38C31 38 32 40 32 40C32 40 33 38 35 38C39 38 40 44 32 50Z" fill="#f4c04e"/><path d="M32 3L35 11L43 14L35 17L32 25L29 17L21 14L29 11Z" fill="#e0a21b"/><circle cx="48" cy="12" r="2.2" fill="#f4c04e"/><circle cx="16" cy="18" r="1.6" fill="#f4c04e"/></svg>Wish<span>Pot</span></div>
+<div><button class="btn stk" id="lg">🔐 Login<small>T&amp;C apply</small></button> <button class="tg" id="tg">🌓</button></div></header>
+
+<div id="home">
+<div class="hero"><span class="tag">💍 Weddings &amp; 🎂 Birthdays</span>
+<h1>Gift the <em>dream</em>,<br>not the clutter.</h1>
+<p class="sub">Tell everyone what you truly want. Guests scan a QR and pay any amount straight to the couple by GPay, PhonePe or any UPI app.</p>
+<button class="btn" id="go">Create your page</button>
+<div class="cnt" id="cnt"></div></div>
+<section><h2>How it works</h2><div class="card">
+<div class="step"><div class="n">1</div><div><b>Sign up with your UPI ID</b><span>Add your GPay / UPI ID and your dream goals.</span></div></div>
+<div class="step"><div class="n">2</div><div><b>Get your QR instantly</b><span>Print it on the invitation card or show it at the venue.</span></div></div>
+<div class="step"><div class="n">3</div><div><b>Guests scan and pay</b><span>Pick a goal and amount, or type any custom amount.</span></div></div>
+<div class="step"><div class="n">4</div><div><b>Money goes straight to you</b><span>Directly into your bank account through UPI. No waiting.</span></div></div></div></section>
+</div>
+
+<div id="me" class="hide"><section><h2 id="mh"></h2>
+<div class="card"><b>Your wedding QR</b><div id="qr"></div><div class="note">Print this on your invitation. Any phone that scans it opens your page.</div>
+<div class="upi">Payments go to: <b id="mu"></b></div>
+<div style="text-align:center"><button class="btn o" id="dl">Copy guest link</button> <a class="btn" id="wa" target="_blank" rel="noopener">Share on WhatsApp</a></div></div>
+<h2 style="margin-top:22px;font-size:20px">Your dream goals</h2><div id="gl"></div>
+<div class="card"><b>Add a goal</b><input type="text" id="gn" placeholder="e.g. Honeymoon in Bali"><input type="number" id="gt" placeholder="Target amount (₹)"><button class="btn" id="ga" style="width:100%;margin-top:6px">Add goal (updates your QR)</button></div>
+<p class="note"><a href="#" id="out" style="color:var(--acc)">Log out</a></p></section></div>
+
+<div id="guest" class="hide"><section><h2 id="gh2"></h2><p style="color:var(--mute);margin:0">Pick a dream to gift, or send any amount. Opens your UPI app (GPay, PhonePe, Paytm).</p>
+<div class="upi">Paying to: <b id="gu"></b> <button class="tg" id="cp">Copy</button></div><div id="gg"></div></section></div>
+<footer>© 2026 WishPot · Made in India 🇮🇳</footer></div>
+
+<div class="mask" id="mk"><div class="mod">
+<h2 style="font-size:22px">Login / Sign up</h2>
+<select id="fk"><option value="0">💍 Wedding</option><option value="1">🎂 Birthday</option></select><input type="text" id="fn" placeholder="Couple names or birthday person's name"><input type="email" id="fe" placeholder="Email (Gmail)"><input type="tel" id="fp" placeholder="Phone number"><input type="date" id="fd">
+<input type="text" id="fu" placeholder="Your GPay / UPI ID (e.g. name@okhdfcbank)" autocapitalize="none" autocomplete="off">
+<div class="tc"><b>Terms &amp; Conditions</b><br>1. Guests pay contributions directly to the UPI ID you provide. WishPot does not hold, process or guarantee any payment.<br>2. You are responsible for entering a correct UPI ID. Payments sent to a wrong ID cannot be recovered by WishPot.<br>3. Any service fee will be told to you in advance, in writing by email, before it is charged.<br>4. WishPot stores your name, email, phone and event date to run your page.</div>
+<label class="chk"><input type="checkbox" id="ft"> I have read and agree to the Terms &amp; Conditions</label>
+<button class="btn" id="fs" style="width:100%">Continue</button>
+<div class="err" id="fm"></div><div class="note"><a href="#" id="fx" style="color:var(--acc)">Close</a></div></div></div>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function rd(k,d){try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}}
+function wr(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function inr(n){return "₹"+Number(n).toLocaleString("en-IN")}
+var UPIRE=/^[A-Za-z0-9._-]{2,}@[A-Za-z]{2,}$/;
+var U=rd("sg2_users",[]),me=rd("sg2_me",null);
+function save(){wr("sg2_users",U);wr("sg2_me",me)}
+function cur(){return U.filter(function(u){return u.code===me})[0]}
+function show(id){["home","me","guest"].forEach(function(x){$(x).classList.toggle("hide",x!==id)})}
+function enc(u){var s=JSON.stringify([u.name,u.upi,u.goals.map(function(g){return [g.n,g.t]}),u.k||0]);return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")}
+function dec(h){try{var b=h.replace(/-/g,"+").replace(/_/g,"/");while(b.length%4)b+="=";var a=JSON.parse(decodeURIComponent(escape(atob(b))));if(!UPIRE.test(a[1]))return null;return {k:+a[3]||0,name:String(a[0]),upi:a[1],goals:a[2].map(function(g){return {n:String(g[0]),t:+g[1]}})}}catch(e){return null}}
+function link(u){return location.href.split("#")[0]+"#g="+enc(u)}
+function pay(c,amt,note){amt=Math.round(+amt);if(!(amt>=1)){alert("Enter a valid amount");return}
+ location.href="upi://pay?pa="+c.upi+"&pn="+encodeURIComponent(c.name.slice(0,40))+"&am="+amt+"&cu=INR&tn="+encodeURIComponent(note.slice(0,45))}
+function render(){
+ $("cnt").textContent=U.length?("💚 "+U.length+" couple"+(U.length>1?"s":"")+" on the list"):"Be the first couple to join 💚";
+ $("lg").firstChild.nodeValue=me?"👤 My page":"🔐 Login";
+ var h=location.hash;
+ if(h.indexOf("#g=")===0){var c=dec(h.slice(3));if(c){window.G=c;$("gh2").textContent=c.k?"Celebrate "+c.name+"'s birthday 🎂":"Bless "+c.name+" 💐";$("gu").textContent=c.upi;
+  var all=[{n:"Give any amount 💝",t:0}].concat(c.goals);
+  $("gg").innerHTML=all.map(function(g,i){return '<div class="goal"><div class="gh"><span>'+esc(g.n)+'</span>'+(g.t?'<span>'+inr(g.t)+'</span>':'')+'</div>'+(g.t?'<div class="gs">Dream target</div>':'')+'<div class="amts">'+[501,1100,2100,5100].map(function(a){return '<button data-i="'+i+'" data-a="'+a+'">'+inr(a)+'</button>'}).join("")+'</div><div class="cu"><input type="number" inputmode="numeric" placeholder="Custom amount ₹" id="c'+i+'"><button class="btn" data-i="'+i+'" data-a="c">Pay</button></div></div>'}).join("")+'<p class="note">After paying in your UPI app, you can send your wishes 🎉<br>On a laptop? Copy the UPI ID above and pay from your phone.</p>';
+  show("guest");return}}
+ var m=me&&cur();
+ if(m&&m.upi){$("mh").textContent="Welcome, "+m.name;$("mu").textContent=m.upi;
+  $("gl").innerHTML=m.goals.length?m.goals.map(function(g,i){return '<div class="goal"><div class="gh"><span>'+esc(g.n)+'</span><span>'+inr(g.t)+'</span></div><div class="amts"><button data-d="'+i+'" style="border-color:#d33;color:#d33;flex:0 0 auto;padding:6px 14px">Remove</button></div></div>'}).join(""):'<p style="color:var(--mute)">No goals yet. Guests can still send any amount.</p>';
+  var q=qrcode(0,"L");q.addData(link(m));q.make();$("qr").innerHTML=q.createSvgTag(4,0);
+  $("wa").href="https://wa.me/?text="+encodeURIComponent((m.k?"Join my birthday celebration 🎂 ":"Bless us on our wedding 💐 ")+link(m));show("me")}else show("home")}
+$("gg").onclick=function(e){var b=e.target.closest("button");if(!b||!window.G)return;var i=+b.dataset.i,g=i?G.goals[i-1].n:"any amount",a=b.dataset.a==="c"?$("c"+i).value:b.dataset.a;pay(G,a,(G.k?"Birthday gift - ":"Shagun - ")+g)};
+$("cp").onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(G.upi);$("cp").textContent="Copied ✓"};
+function open_(){$("mk").classList.add("on")}function shut(){$("mk").classList.remove("on")}
+$("lg").onclick=function(){if(me&&cur()){location.hash="";render()}else open_()};$("go").onclick=function(){if(me&&cur()){render()}else open_()};$("fx").onclick=function(e){e.preventDefault();shut()};
+$("fs").onclick=function(){var n=$("fn").value.trim(),e=$("fe").value.trim(),p=$("fp").value.replace(/\D/g,""),d=$("fd").value,v=$("fu").value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(e)||p.length<10){$("fm").textContent="Enter your names, a valid email and a 10-digit phone.";return}
+ if(!UPIRE.test(v)){$("fm").textContent="Enter a valid UPI ID like name@okhdfcbank.";return}
+ if(!$("ft").checked){$("fm").textContent="Please accept the Terms & Conditions to continue.";return}
+ var u=U.filter(function(x){return x.email.toLowerCase()===e.toLowerCase()})[0];
+ if(!u){u={name:n,email:e,phone:p,date:d,upi:v,code:Math.random().toString(36).slice(2,8),k:+$("fk").value,goals:+$("fk").value?[{n:"Dream gadget",t:50000},{n:"Trip with friends",t:30000}]:[{n:"Honeymoon",t:300000},{n:"Our first home",t:5000000}],t:Date.now()};U.push(u)}else{u.k=+$("fk").value;u.upi=v;u.name=n;u.phone=p;u.date=d}
+ me=u.code;save();shut();$("fm").textContent="";location.hash="";render()};
+$("ga").onclick=function(){var c=cur(),n=$("gn").value.trim(),t=+$("gt").value;if(!c||!n||t<=0)return;c.goals.push({n:n.slice(0,40),t:t});save();$("gn").value="";$("gt").value="";render()};
+$("gl").onclick=function(e){var b=e.target.closest("button");if(!b)return;var c=cur();c.goals.splice(+b.dataset.d,1);save();render()};
+$("out").onclick=function(e){e.preventDefault();me=null;save();render()};
+$("dl").onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText(link(cur()));$("dl").textContent="Copied ✓"};
+$("tg").onclick=function(){var r=document.documentElement,d=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches);r.setAttribute("data-theme",d?"light":"dark")};
+window.addEventListener("hashchange",render);render();
+</script></body></html>
